@@ -1,8 +1,8 @@
 {
-  "release": "v2.3.2-js.1",
+  "release": "v2.3.3-js.1",
   "repository": "https://github.com/saberraz/geodiff-js",
-  "geodiff_version": "2.3.2",
-  "geodiff_commit": "b3b132015d98b295ca99ebd928cd77d0292a58c3",
+  "geodiff_version": "2.3.3",
+  "geodiff_commit": "2c8ade4d1a7e12101571c1bf36d57c6aadf27bb4",
   "patches": [
     "0001-build-with-emscripten.patch"
   ],
@@ -11,7 +11,7 @@
   "babel": "8.0.7",
   "link_flags": "-O2 -fexceptions -sWASM=0 -sWASMFS=1 -sENVIRONMENT=web -sMODULARIZE=1 -sFORCE_FILESYSTEM=1 -sALLOW_MEMORY_GROWTH=1 -sINVOKE_RUN=0 -Wno-deprecated -sINITIAL_MEMORY=33554432 -sSTACK_SIZE=1048576",
   "files": {
-    "geodiff_inc.js": "0323b72fb5345f360c77483bfdf130299eae7c8f00114006b12d765619099894",
-    "geodiff.qml.js": "b887fe32789e522541be217f6d59d71885993f438d2a9310aac4524c766799e1"
+    "geodiff_inc.js": "fbe208a8a5c2ec5d64e17d58eb4918bb539b2e79f8cba4e1b442d8c9a4996837",
+    "geodiff.qml.js": "fae161494b4d4ccd87d3c67338ee2b7a2f60d65c83ce9829154aee0ebbd80eca"
   }
 }
